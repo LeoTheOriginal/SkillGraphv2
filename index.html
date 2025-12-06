@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <h1>Cod.</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#">Dashboard</a></li>
+                    <li class="active"><a href="#">Invoices</a></li>
+                    <li><a href="#">Proposals</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Transactions</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Customers</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-user">
+                <div class="user-avatar"></div>
+                <div class="user-info">
+                    <span class="user-name">Adam</span>
+                    <a href="#" class="logout-link">Log Out</a>
+                </div>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search...">
+                </div>
+                <div class="header-actions">
+                    <button class="add-invoice-btn">+ Add Invoice</button>
+                    <div class="header-icons">
+                        <!-- Icons would go here -->
+                    </div>
+                </div>
+            </header>
+            <section class="summary-cards">
+                <div class="card">
+                    <div class="card-icon overdue"></div>
+                    <div class="card-info">
+                        <span class="card-title">Overdue</span>
+                        <span class="card-value">$5,879</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon outstanding"></div>
+                    <div class="card-info">
+                        <span class="card-title">Total Outstanding</span>
+                        <span class="card-value">$25,321</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon draft"></div>
+                    <div class="card-info">
+                        <span class="card-title">In Draft</span>
+                        <span class="card-value">$2,000</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon due"></div>
+                    <div class="card-info">
+                        <span class="card-title">Due in 30 days</span>
+                        <span class="card-value">$11,210</span>
+                    </div>
+                </div>
+            </section>
+            <section class="latest-invoices">
+                <h2>Latest Invoices</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>INVOICE NO.</th>
+                            <th>CUSTOMER</th>
+                            <th>DATE</th>
+                            <th>AMOUNT</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#00123</td>
+                            <td>Alex Smith</td>
+                            <td>15/08/2023</td>
+                            <td>$1,200</td>
+                            <td><span class="status paid">Paid</span></td>
+                        </tr>
+                        <tr>
+                            <td>#00124</td>
+                            <td>John Doe</td>
+                            <td>14/08/2023</td>
+                            <td>$800</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>#00125</td>
+                            <td>Jane Roe</td>
+                            <td>12/08/2023</td>
+                            <td>$2,500</td>
+                            <td><span class="status paid">Paid</span></td>
+                        </tr>
+                        <tr>
+                            <td>#00126</td>
+                            <td>Peter Jones</td>
+                            <td>10/08/2023</td>
+                            <td>$500</td>
+                            <td><span class="status overdue">Overdue</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
